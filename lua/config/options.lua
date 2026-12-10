@@ -26,6 +26,10 @@ vim.diagnostic.config({
 
 vim.opt.list = false
 
+-- no full-line highlight on the cursor line; keep the current line number highlighted
+vim.opt.cursorline = true
+vim.opt.cursorlineopt = "number"
+
 -- hide netrw's help/sort banner at the top of the listing
 vim.g.netrw_banner = 0
 

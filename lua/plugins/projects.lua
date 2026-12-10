@@ -6,6 +6,10 @@ return {
     config = function()
       require("project_nvim").setup({
         manual_mode = false,
+        -- "lsp" detection calls vim.lsp.buf_get_clients(), removed in nvim 0.11+
+        -- (plugin is unmaintained since 2023). Pattern detection still finds
+        -- .git / package.json / Makefile etc.
+        detection_methods = { "pattern" },
       })
     end,
   },
